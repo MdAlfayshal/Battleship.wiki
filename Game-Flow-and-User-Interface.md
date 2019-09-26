@@ -10,7 +10,7 @@ Two player will predict the location of each other's battleship until one side s
 The players will be asked whether they wish to play again or go back to the menu. 
 ## Game Flow
 ![](https://camo.githubusercontent.com/8d1135b9fdae711158814b9c8d76508ec6eaf2b2/687474703a2f2f692e696d6775722e636f6d2f6563784279306e2e706e67)
-the picture above shows the game flow of the battleship game.
+The picture above shows the game flow of the battleship game.
 ## Credit Scene
 ![](https://media1.giphy.com/media/5QUMdMJwC2PI0JzeIw/200.webp?cid=790b7611d79377787c6b5f570460f3938c6a6c5385aadf47&rid=200.webp)
 # User Interface
