@@ -1,7 +1,7 @@
 Battleship is a war-themed board game for two players in which the opponents try to guess the location of the other's various ships. A paper and pencil version of the game dates back to World War I, but most people are familiar with the game through the plastic board game that was first marketed by the Milton Bradley Company in 1967. 
 
 ![](https://i.ytimg.com/vi/-6U7XKG1Dps/hqdefault.jpg) 
-**  Photo caption: Paper version of battleship**
+**Photo caption: Paper version of battleship**
 
 The main objective of the game is to guess the location of the ships each player hides on a plastic grid containing vertical and horizontal space coordinates. Players take turns calling out row and column coordinates on the other player's grid in an attempt to identify a square that contains a ship.
 
