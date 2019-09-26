@@ -3,7 +3,6 @@
 ![](https://user-images.githubusercontent.com/55339719/65670888-d07c1180-e078-11e9-9960-2cd53e7f3dad.jpeg)
 **Photo Caption: From the left Fayshal, Michael and Tauheed.**
 ## Team Members Description
-_MD AL FAYSHAL BIN SHIRAJ, ID - 100074746_
-_MICHAEL WONG GENG WU, ID - 100067047_
-_MIRZA TAUHEED SHAH BAIG, ID - 100074555_
-
+**MD AL FAYSHAL BIN SHIRAJ, ID - 100074746**
+**MICHAEL WONG GENG WU, ID - 100067047**
+**MIRZA TAUHEED SHAH BAIG, ID - 100074555**
