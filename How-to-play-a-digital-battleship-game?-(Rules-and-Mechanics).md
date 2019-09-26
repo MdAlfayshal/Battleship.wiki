@@ -1,4 +1,4 @@
-# Game Mechanics
+# Gameplay Mechanics
 ## Game Board
 The game board is comprised of a map displayed in the form of a square which is divided into several tiles. 
 ### Arena
