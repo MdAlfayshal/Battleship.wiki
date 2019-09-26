@@ -7,6 +7,8 @@
 ![](https://images.squarespace-cdn.com/content/v1/56d725b88a65e2c48c079abf/1475379927524-R3YIQKGZ1VNHAJQ01RI9/ke17ZwdGBToddI8pDm48kHUzxcQwd2DgHE3KO6VtZClZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIjemT7TLA_6Za-g0iyqDFHfh0kLGIF9yLJqKkHdIutdkKMshLAGzx4R3EDFOm1kBS/battleship_xboxone_review4-e1472225129628.jpeg)
 ## Game Flow
 ![](https://camo.githubusercontent.com/8d1135b9fdae711158814b9c8d76508ec6eaf2b2/687474703a2f2f692e696d6775722e636f6d2f6563784279306e2e706e67)
+## Closing Credit
+[Closing Credit](https://youtu.be/cFJZFWTmGAw)
 # User Interface
 ![](https://www.noteloop.com/assets/img/kit/fui/movie/battleship/b-555.jpg)
 The picture above shows the 
