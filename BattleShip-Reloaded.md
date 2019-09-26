@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+# This is my team
