@@ -1,22 +1,22 @@
 # Assets
 ## Images
-1. Game Map
+### Game Map
  * Background image containing water and stuff
-2. Battleships
+### Battleships
  * Carrier
  * Battleship
  * Cruiser
  * Submarine
  * Destroyer
-3. Marker
+### Marker
  * An image of a red colored 'X' symbol
-4. Other
+### Other
  * Splash screen image
  * Menu/Options background image
  * Credits background
 ## Sounds
-1. Introduction theme song
-2. Gameplay sounds
+### Introduction theme song
+### Gameplay sounds
  * Boom sound
  * Sink sound
  * Win sound
