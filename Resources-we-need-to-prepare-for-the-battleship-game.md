@@ -15,7 +15,7 @@
  * Menu/Options background image
  * Credits background
 ## Sounds
-1. Introduction theme
+1. Introduction theme song
 2. Gameplay sounds
  * Boom sound
  * Sink sound
