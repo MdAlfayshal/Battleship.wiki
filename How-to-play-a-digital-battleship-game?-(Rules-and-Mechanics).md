@@ -16,11 +16,11 @@ The locations of each players fleet of _battleships_ will be hidden from the oth
 
 The purpose of the game is to sink the opponents fleet before them. Some limitations of the game include:
 * Cant target the same tile twice
-* Cant target more than 1 tile each turn
+* Cant target more than 1 tile each turn if the water is hit instead of the ship
 * Cant see the opponents game board
 ## Playing the game
 ### Taking turns
-Each player takes a turn to hit the opponents ships tile by tile. Only one tile can be targeted each turn by the player.
+Each player takes a turn to hit the opponents ships tile by tile. One tile can be targeted each turn by the player. If the ship is hit, then the player can target another tile. However, if the water is hit then the turn ends.
 ### Losing
 A player loses the game once all their ships have been hit and their entire fleet of battleships has been sunk. A dancing rabbit appears on the losers screen to mock their loss and make fun of them for being so incompetent.
 
