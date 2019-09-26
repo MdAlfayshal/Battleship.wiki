@@ -2,6 +2,10 @@
 ## Introduction screen of the battleship game
 ![](http://wpuploads.appadvice.com/wp-content/uploads/2011/06/battleship_ipad_screen1large.jpg)
 The player can choose the game mode they wish to play and change the game settings.
+Game Mode:
+* Classic - Consists of two players and the game ends until one of the player destroyed the game one by one
+* Salvo - Allows players to call five shots per turn instead of just one.
+* SuperWeapons - 
 ## In game screen
 ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
 Two player will predict the location of each other's battleship until one side successfully destroyed all the opponent's battleship. 
