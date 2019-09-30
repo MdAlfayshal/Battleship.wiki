@@ -4,8 +4,8 @@
 The player can choose the game mode they wish to play and change the game settings.
 Game Mode:
 * Classic - Consists of two players and the game ends until one of the player destroyed the game one by one
-* Salvo - Allows players to call five shots per turn instead of just one.
-* SuperWeapons - 
+* Salvo - Allows players to call five shots per turn instead of just one. This mode will make the game faster than a traditional battleship mode.
+* SuperWeapons - Players get to choose four offensive or defensive weapons for their arsenal. Each one has a different "charge time" which means the player can only use it after a certain number of turns has elapsed.
 ## In game screen
 ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
 Two player will predict the location of each other's battleship until one side successfully destroyed all the opponent's battleship. 
