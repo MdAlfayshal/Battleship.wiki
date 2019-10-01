@@ -8,6 +8,7 @@ Game Mode:
 * SuperWeapons - Players get to choose four offensive or defensive weapons for their arsenal. Each one has a different "charge time" which means the player can only use it after a certain number of turns has elapsed.
 ## In game screen
 ![](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
+
 Two player will predict the location of each other's battleship until one side successfully destroyed all the opponent's battleship. 
 ## High scorer in the game
 ![](https://images.squarespace-cdn.com/content/v1/56d725b88a65e2c48c079abf/1475379927524-R3YIQKGZ1VNHAJQ01RI9/ke17ZwdGBToddI8pDm48kHUzxcQwd2DgHE3KO6VtZClZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIjemT7TLA_6Za-g0iyqDFHfh0kLGIF9yLJqKkHdIutdkKMshLAGzx4R3EDFOm1kBS/battleship_xboxone_review4-e1472225129628.jpeg)
