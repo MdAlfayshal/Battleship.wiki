@@ -1,6 +1,6 @@
 # Graphical User Interfaces
 ## Introduction screen of the battleship game
-![](http://wpuploads.appadvice.com/wp-content/uploads/2011/06/battleship_ipad_screen1large.jpg)
+![](https://user-images.githubusercontent.com/55531006/65942600-35ac7a00-e460-11e9-884f-06f2ef54854a.jpg)
 The player can choose the game mode they wish to play and change the game settings.
 Game Mode:
 * Classic - Consists of two players and the game ends until one of the player destroyed the game one by one
