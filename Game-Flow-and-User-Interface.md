@@ -3,7 +3,7 @@
 ![](https://user-images.githubusercontent.com/55531006/65942600-35ac7a00-e460-11e9-884f-06f2ef54854a.jpg)
 The player can choose the game mode they wish to play and change the game settings.
 Game Mode:
-* Classic - Consists of two players and the game ends until one of the player destroyed the game one by one
+* Classic - Players take turns firing shots (by choosing a grid coordinate) to attack enemy ships. The game ends until all the enemy's ships are destroyed.
 * Salvo - Allows players to call five shots per turn instead of just one. This mode will make the game faster than a traditional battleship mode.
 * SuperWeapons - Players get to choose four offensive or defensive weapons for their arsenal. Each one has a different "charge time" which means the player can only use it after a certain number of turns has elapsed.
 ## In game screen
