@@ -12,5 +12,5 @@
 * FileDialog_ScrollSmall.png
 ## panels 
 * FileDialog.txt
-##src --> Model
+## src --> Model
 * Tile.cs
