@@ -23,7 +23,7 @@
 * change _Scores.Item --> _Scores[i]
 * change _Music (menu), _Sounds (sound), _Fonts (font), _Images (image) --> _Music [menu], _Sounds [sound], _Fonts [font], _Images [image]
 
-Additional Errors Fixed
+## Additional Errors Fixed
 
 ### UtilityFunctions.cs(DrawCustomField())
 switch (grid.Item (row, col)) --> switch (grid[row, col]) 
