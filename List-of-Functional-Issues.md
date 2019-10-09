@@ -24,19 +24,24 @@
 * change _Music (menu), _Sounds (sound), _Fonts (font), _Images (image) --> _Music [menu], _Sounds [sound], _Fonts [font], _Images [image]
 
 Additional Errors Fixed
+
 UtilityFunctions.cs(DrawCustomField())
-switch (grid.Item (row, col))  switch (grid[row, col]) 
+
+switch (grid.Item (row, col)) --> switch (grid[row, col]) 
 
 GameResources.cs(FreeFonts())
-foreach (obj in _Fonts.Values)  foreach (Font obj in _Fonts.Values) 
+
+foreach (obj in _Fonts.Values) --> foreach (Font obj in _Fonts.Values) 
 
 GameResources.cs  FreeImages()
-foreach (obj in _Images.Values)  foreach (Bitmap obj in _Images.Values) 
+
+foreach (obj in _Images.Values) --> foreach (Bitmap obj in _Images.Values) 
 
 GameResources.cs  FreeSounds()
-foreach (obj in _Sounds.Values)  foreach (SoundEffect obj in _Sounds.Values) 
+foreach (obj in _Sounds.Values) --> foreach (SoundEffect obj in _Sounds.Values) 
 
 GameResources.cs  FreeMusic()
+
 foreach (obj in _Music.Values)  foreach (Music obj in _Music.Values) 
 
 # (Add class name to methods)
