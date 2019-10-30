@@ -3,8 +3,8 @@
 * Similarly, when a player loses he will get a pop up on the screen showing that he has lost the game. (Done)
 * A function can be added which enables the player to capture the game screen to save his best moments.
 * An easy player mode feature can be added so that the player can play all three types of game modes. (Done)
-* A function to change the background music
-* A function to change the icon of the mute button to let the user identify that the sound is muted or unmuted.
+* A function to change the background music (Done)
+* A function to change the icon of the mute button to let the user identify that the sound is muted or unmuted. 
 * A function to switch the screen to full screen or windowed mode.
 * A game feature that can improve the visual. In this case the view of the ship can be changed from top view to side view with a different image.
 * In usual battleship game the board is set at the beginning, but this game play aspect can be changed. How about the players can move a ship by one block up, left, right or down using his move. That means he does not attack in that move.
