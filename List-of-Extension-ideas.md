@@ -7,7 +7,6 @@
 * A function to stop, pause or resume the music. (Done) MD
 * A function to switch the screen to full screen or windowed mode. (Done) Micheal
 * A function to take a screenshot and save it in the computer. (Done) MD 
-* A game feature that can improve the visual. In this case the view of the ship can be changed from top view to side view with a different image.
-* In usual battleship game the board is set at the beginning, but this game play aspect can be changed. How about the players can move a ship by one block up, left, right or down using his move. That means he does not attack in that move.
-* In addition to the previous feature, 4 mines can be added in the board each mine occupies 1 block. When a player hits a mine of the opponent then he wont be able to move for 2 usual moves.  
-  
+* Bonus Points for successive hits
+* Different ship sizes in different game modes
+* Game Timer in AI modes
